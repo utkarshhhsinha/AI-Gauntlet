@@ -20,8 +20,6 @@ to the optimal model with automatic failover. Self-hostable, works with 26 agent
 [![GitHub stars](https://img.shields.io/github/stars/utkarshhhsinha/AI-Gauntlet?style=flat)](https://github.com/utkarshhhsinha/AI-Gauntlet/stargazers)
 [![Discord](https://img.shields.io/badge/Discord-Join-5865F2?logo=discord&logoColor=white)](https://discord.gg/W8gYBn226t)
 
-[Website](https://github.com/utkarshhhsinha/AI-Gauntlet) · [Docs](https://github.com/utkarshhhsinha/AI-Gauntlet/docs) · [Quickstart](https://github.com/utkarshhhsinha/AI-Gauntlet/docs/cloud-quickstart) · [Download](https://github.com/utkarshhhsinha/AI-Gauntlet/download) · [Vision](VISION.md) · [Self-Hosting](SELF_HOSTING.md) · [Discord](https://discord.gg/W8gYBn226t) · [X](https://x.com/AIGauntletAI)
-
 **English | [简体中文](README.zh.md)**
 
 </div>
