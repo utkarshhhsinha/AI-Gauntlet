@@ -1,11 +1,5 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/logo-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="docs/assets/logo-light.svg">
-  <img alt="AI Gauntlet" src="docs/assets/logo-light.svg" width="50">
-</picture>
-
 # AI Gauntlet
 
 **Agents that show up on the board — with intelligent routing built in.**
